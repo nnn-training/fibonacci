@@ -1,6 +1,6 @@
 services:
   app:
-    image: node:22.22.0
+    image: node:26.15.1
     tty: true
     volumes:
       - .:/app
